@@ -1,4 +1,12 @@
-## Hi there 👋
+<div align="center">
+
+
+  
+|[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zhinianboke&layout=compact&langs_count=8&count_private=true)](https://github.com/anuraghazra/github-readme-stats)|![zhinianboke's GitHub stats](https://github-readme-stats.vercel.app/api?username=zhinianboke&show_icons=true&theme=tokyonight&count_private=true&title_color=fff&bg_color=E0FFFF,87CEFA,1E90FF&text_color=FFEFD5&locale=cn&icon_color=DEB887&count_private=true)|
+| ------------- | ------------- |
+  
+</div>
+
 
 <!--
 **zhinianboke/zhinianboke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
